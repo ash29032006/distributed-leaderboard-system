@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+key.pem
+cert.pem
+paml.code-workspace
